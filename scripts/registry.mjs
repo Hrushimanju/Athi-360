@@ -1,5 +1,5 @@
 import { readFileSync } from 'node:fs';
-export const STATUSES = ['live','in-development','in-design'];
+export const STATUSES = ['live','in-development','in-design','paused','suspended'];
 export const loadRegistry = p => JSON.parse(readFileSync(p,'utf8'));
 export function validateRegistry(reg){
   const errs=[]; const seen=new Set(); const c = reg.company || {};

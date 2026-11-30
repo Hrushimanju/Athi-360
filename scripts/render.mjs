@@ -1,4 +1,4 @@
-const label = s => ({ live:'Live', 'in-development':'In development', 'in-design':'In design' })[s];
+const label = s => ({ live:'Live', 'in-development':'Work in progress', 'in-design':'In design', paused:'Paused (Next Phase)', suspended:'Suspended' })[s];
 const link = p => p.siteUrl ? `[${p.siteUrl.replace('https://','')}](${p.siteUrl})` : 'No public site yet';
 
 export function renderAll(reg){
@@ -34,7 +34,7 @@ export function renderAll(reg){
     '# Service status', '',
     'Written by us. Newest entries first in `incidents/` and `maintenance/`. This page is not automated.', '',
     '| Product | State | Notes |', '|---|---|---|',
-    ...reg.projects.map(p => `| ${p.name} | ${label(p.status)} | No incidents recorded. |`), ''
+    ...reg.projects.map(p => `| ${p.name} | ${label(p.status)} | ${p.statusNote || 'No incidents recorded.'} |`), ''
   ].join('\n'));
   for(const p of reg.projects){
     const d = `projects/${p.slug}`;

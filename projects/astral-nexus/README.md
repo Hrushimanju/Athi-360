@@ -1,6 +1,6 @@
 # Astral Nexus
 
-**Status:** Live
+**Status:** Suspended
 
 ## The problem
 
@@ -8,15 +8,15 @@ World cultures built deep mathematical and symbolic traditions to read the sky, 
 
 ## Who it is for
 
-Curious explorers and pattern-seekers who want to enter their birth details, palm readings or dream symbols and see how different cultural systems and traditions interpret them side by side, alongside scholars working with historical manuscripts.
+Curious explorers and pattern-seekers comparing how different cultural systems and traditions calculate and interpret a chart.
 
 ## What it does today
 
-A live multi-tradition platform at astralnexus.athi360.uk across 7 languages: calculates your birth chart (Lagna, Moon sign, rising sign, nakshatras and dashas) on your own device with a real open-source ephemeris, alongside cross-cultural reading traditions, card decks and dream dossiers backed by 530+ researched sources.
+Suspended (archival build remains online at astralnexus.athi360.uk): calculates birth charts (Lagna, Moon sign, rising sign, nakshatras and dashas) locally on device with an open-source ephemeris across 7 languages, backed by 530+ researched sources. Active development is suspended because, despite the source depth underneath, the web experience still lands in the same generic category as countless other astrology websites.
 
 ## What it could mean later
 
-Expanded palmistry (Hastarekha) and comparative cultural reading modules, place-aware sky tools, and a cited archive of ancient palm leaves and historical texts.
+Suspended. The existing ephemeris calculator and 530-source dossier archive remain online as a completed static record.
 
 ## Links
 

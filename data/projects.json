@@ -12,31 +12,20 @@
       "74100 - Specialised design activities",
       "74909 - Other professional, scientific and technical activities not elsewhere classified"
     ],
-    "source": "Companies House, checked 2026-10-05",
-    "line": "We build software that gives people back things modern life wore away: shared stories, hands-on curiosity, home cooking, and the confidence to look after their own affairs."
+    "source": "Companies House, checked 2026-11-30",
+    "line": "We build software that gives people back things modern life wore away: clear legal and financial records, hands-on curiosity, shared stories, and the confidence to look after their own affairs."
   },
   "projects": [
     {
-      "slug": "kathaa",
-      "name": "Kathaa 360",
+      "slug": "consumersuit",
+      "name": "ConsumerSuit",
       "status": "live",
-      "siteUrl": "https://kathaa.athi360.uk",
-      "ownDomain": false,
-      "problem": "Two vital traditions have faded: bedtime stories that teach morals and reflection, and the traditional folk tales once told aloud on neighbourhood streets that passed down local culture. Endless scrolling leaves people disconnected from their roots, while many online retellings rely on Western or British colonial sources rather than truthful indigenous records.",
-      "audience": "Children, families, students and busy adults who want one focused hour of spoken bedtime stories, street folk tales and moral education, with a private journal for ideas and thoughts as they listen.",
-      "today": "A live spoken-storytelling web app with The 12 Jyotirlingas (first 3 chapters, clearly marked as AI-assisted Sanskrit and English drafts awaiting human Sanskrit scholar review), spoken narration, a built-in private browser journal, and a strict 60-minute daily limit.",
-      "future": "Why one hour a day? Because we do not want to take much of your time, and one hour of daily knowledge starts like a seed that grows into a wisdom plant for the future. Ahead: street folk tales, regional legends, moral fables, family accounts, and narration in familiar voices with recorded consent."
-    },
-    {
-      "slug": "dish",
-      "name": "Dish (What Do I Cook Today?)",
-      "status": "live",
-      "siteUrl": "https://dish.athi360.uk",
-      "ownDomain": false,
-      "problem": "Bachelors, students, and solo-living people who enjoy food often find recipe sites written for stocked family pantries, with little guidance on pan heat, zero-oil substitutions, or regional allergen rules.",
-      "audience": "Bachelors, solo households, and kitchen beginners cooking from whatever is already in the fridge, plus curious learners trying small-batch weekly mystery-ingredient challenges.",
-      "today": "A live web app at dish.athi360.uk: tap or type the ingredients you have (including Hinglish like jeera, tamatar, aloo, tel) to match across 1,277 safety-gated recipes (17 hand-written solo staples plus 1,260 AI-drafted recipes machine-checked for doneness cues, raw-meat hygiene, and UK/EU/US/India allergens, each clearly marked as not yet human-reviewed), with no-oil variants, stove-knob heat guidance, 5 interactive 3D WebGL cooking physics scenes, and a Monday 5-ingredient Chef's Challenge.",
-      "future": "Human culinary testing across the AI-drafted recipe library, verified household food-hygiene sources for India and EU registers, and community-rated weekly solo cooking experiments."
+      "siteUrl": "https://consumer-suit.uk",
+      "ownDomain": true,
+      "problem": "Ordinary people facing a consumer, tenancy, or workplace dispute often cannot afford a solicitor and struggle to work out which statute sections or time limits apply to their facts before critical deadlines expire.",
+      "audience": "Everyday citizens in England and Wales (tenants, consumers, and employees, including people whose first language is not English) organising their own dispute timeline, evidence, and correspondence as litigants in person.",
+      "today": "A live self-help legal information web app in public beta (not legal advice and not a law firm) covering 63 statutes across 8 areas of England and Wales civil and employment law. It structures scattered notes and documents into a chronological timeline, checks statutory deadlines, fetches live statute sections from legislation.gov.uk, and publishes open accuracy scorecards at consumer-suit.uk/beta.html.",
+      "future": "Solicitor-reviewed pilot evaluations with university law clinics and advice bodies, tighter multi-run section determinism, and structured summaries designed to help advisers and tribunal panels read litigant-in-person bundles faster."
     },
     {
       "slug": "circuit-lab",
@@ -50,37 +39,63 @@
       "future": "Simulating component upgrades and where they perform best, planning component placement inside confined systems for researchers, and finding leaner, higher-efficiency circuits verified by a real SPICE solver."
     },
     {
+      "slug": "billrecon",
+      "name": "BillRecon (Billing Reconciliation Bridge)",
+      "status": "live",
+      "siteUrl": "https://billrecon.athi360.uk",
+      "ownDomain": false,
+      "problem": "UK trades and service companies record completed work in job-management software (such as ServiceM8, Tradify, Jobber, Simpro, or spreadsheets) and raise invoices separately in accounting software (such as Xero, QuickBooks, Sage, or FreeAgent). Between the job sheet and the ledger, completed billable jobs go uninvoiced, sync retries create duplicate invoices, customer payments sit unallocated, paid invoices remain marked overdue, and VAT, CIS (20%/30%), retention, or card-fee deductions leave unexplained gaps.",
+      "audience": "UK trades, contractors, and service businesses (plumbers, electricians, heating engineers, builders, and maintenance teams) alongside their bookkeepers and accountants checking monthly job exports against sales ledgers.",
+      "today": "A live deterministic, zero-AI monthly billing reconciliation engine at billrecon.athi360.uk. Companies export two standard files (.CSV, .XLSX, or .JSON up to 5 MB) from their job system and accounting ledger with no software installations or passwords required. Integer-pence rule-based code matches every completed job in temporary Cloudflare Worker memory (no AI reads the data, no files saved to disk), separating potentially unbilled completed work to chase immediately from bookkeeping discrepancies (duplicate invoices, paid-showing-unpaid, unallocated payments, and amount mismatches) to check with an accountant, enforced by strict row accounting (rows received = rows processed + rows needing review + rows unreadable) across 130 internal UK scenarios.",
+      "future": "Monthly audit pilots with UK trade businesses and bookkeeping practices, additional direct export presets for specialist field-service software, and accountant hand-off packs."
+    },
+    {
+      "slug": "kathaa",
+      "name": "Kathaa 360",
+      "status": "in-development",
+      "statusNote": "Work in progress — building out the collection of primary-source stories, articles, and story elaborations.",
+      "siteUrl": "https://kathaa.athi360.uk",
+      "ownDomain": false,
+      "problem": "Two vital traditions have faded: bedtime stories that teach morals and reflection, and the traditional folk tales once told aloud on neighbourhood streets that passed down local culture. Endless scrolling leaves people disconnected from their roots, while many online retellings rely on Western or British colonial sources rather than truthful indigenous records.",
+      "audience": "Children, families, students and busy adults who want one focused hour of spoken bedtime stories, street folk tales and moral education, with a private journal for ideas and thoughts as they listen.",
+      "today": "Work in progress at kathaa.athi360.uk: the core spoken-storytelling player, 60-minute daily limit, automated rights gate, and private browser journal are live with the first 3 chapters of The 12 Jyotirlingas (marked as AI-assisted Sanskrit and English drafts awaiting human scholar review) plus 12 English, Hindi, and Telugu source texts in the local reader pipeline. Currently marked Work in Progress as we assemble a much broader collection of stories, supporting cultural and historical articles, and full narrative and moral elaborations of each story.",
+      "future": "Completing the collection of regional folk tales, historical articles, and full chapter elaborations, alongside human Sanskrit/Hindi/Telugu scholar review and natural recorded storytelling voices."
+    },
+    {
       "slug": "hrushimanju",
       "name": "Hrushimanju",
-      "status": "live",
+      "status": "paused",
+      "statusNote": "Paused for next phase — resumes once we enter real fashion design simulations on a 3D mannequin with accurate colour analysis and wardrobe selections.",
       "siteUrl": "https://hrushimanju.uk",
       "ownDomain": true,
       "problem": "Most people own plenty of clothes they rarely combine well because nobody shows how lightness contrast, undertone hue gap, and silhouette balance work together, while commercial styling apps push new purchases or output rigid single-photo seasonal labels that flip whenever room lighting changes.",
-      "audience": "Adults (18+) who want an analytical way to compare outfits using the wardrobe they already own, alongside cosplayers and self-taught fashion learners studying colour geometry and proportion.",
-      "today": "A live 18+ static garment-only showcase at hrushimanju.uk: compares Look A against Look B in browser RAM using 3D CIELAB colour geometry, four-illuminant Bradford chromatic adaptation (6500K to 2700K), nine structural outfit rules, and manual non-ranked Shade Twin reference swatches (with zero face-photo uploads while formal DPIA and age-assurance review is in progress, and zero server calls).",
-      "future": "Completing external DPIA and age-assurance sign-off, controlled-capture colour calibration kits for cosplayers, and custom outfit prototyping."
+      "audience": "Adults (18+) who want an analytical way to compare outfits using the wardrobe they already own, alongside cosplayers and self-taught fashion learners studying colour geometry, drape, and proportion.",
+      "today": "Paused for our next phase (Phase 1 static garment-only browser-RAM showcase remains online at hrushimanju.uk): compares Look A against Look B in browser RAM using 3D CIELAB colour geometry, four-illuminant Bradford chromatic adaptation (6500K to 2700K), nine structural outfit rules, and manual non-ranked Shade Twin reference swatches. After our 391-subject pre-registered lighting study and local 3D MakeHuman mannequin garment-draping trials showed where casual phone selfies and simple shell meshes fall short, active work is paused until we progress to a later phase of real fashion design simulations on a mannequin with accurate colour analysis and wardrobe selections.",
+      "future": "Resuming in a later phase when we enter the realm of real pattern-based fashion design simulations on a 3D mannequin, backed by controlled-lighting colour accuracy and validated wardrobe selection."
     },
     {
-      "slug": "consumersuit",
-      "name": "ConsumerSuit",
-      "status": "live",
-      "siteUrl": "https://consumer-suit.uk",
-      "ownDomain": true,
-      "problem": "Ordinary people facing a consumer, tenancy, or workplace dispute often cannot afford a solicitor and struggle to work out which statute sections or time limits apply to their facts before critical deadlines expire.",
-      "audience": "Everyday citizens in England and Wales (tenants, consumers, and employees, including people whose first language is not English) organising their own dispute timeline, evidence, and correspondence as litigants in person.",
-      "today": "A live self-help legal information web app in public beta (not legal advice and not a law firm) covering 63 statutes across 8 areas of England and Wales civil and employment law. It structures scattered notes and documents into a chronological timeline, checks statutory deadlines, fetches live statute sections from legislation.gov.uk, and publishes open accuracy scorecards at consumer-suit.uk/beta.html.",
-      "future": "Solicitor-reviewed pilot evaluations with university law clinics and advice bodies, tighter multi-run section determinism, and structured summaries designed to help advisers and tribunal panels read litigant-in-person bundles faster."
+      "slug": "dish",
+      "name": "Dish (What Do I Cook Today?)",
+      "status": "suspended",
+      "statusNote": "Suspended — a standalone recipe web app cannot compete with Instagram Reels for daily cooking discovery.",
+      "siteUrl": "https://dish.athi360.uk",
+      "ownDomain": false,
+      "problem": "Bachelors, students, and solo-living people who enjoy food often find recipe sites written for stocked family pantries, with little guidance on pan heat, zero-oil substitutions, or regional allergen rules.",
+      "audience": "Bachelors, solo households, and kitchen beginners cooking from whatever is already in the fridge.",
+      "today": "Suspended (archival build remains online at dish.athi360.uk): matches ingredients in English and Hinglish across 1,277 safety-gated recipes (17 hand-written solo staples plus 1,260 AI-drafted recipes machine-checked for doneness cues, raw-meat hygiene, and UK/EU/US/India allergens), with no-oil variants, stove-knob heat guidance, and 5 interactive 3D WebGL cooking physics scenes. Active development is suspended because in practice solo cooks look to Instagram Reels and short-form video feeds for quick meal inspiration rather than a standalone recipe web app.",
+      "future": "Suspended. The existing web app and offline APK remain hosted as part of the studio record, with no further feature work planned."
     },
     {
       "slug": "astral-nexus",
       "name": "Astral Nexus",
-      "status": "live",
+      "status": "suspended",
+      "statusNote": "Suspended — despite deep source research, in practice it still reads as another generic astrology site.",
       "siteUrl": "https://astralnexus.athi360.uk",
       "ownDomain": false,
       "problem": "World cultures built deep mathematical and symbolic traditions to read the sky, the palm and dreams—yet modern astrology apps scatter and flatten them into generic, ad-ridden pop horoscopes that never show how different traditions interpret the same blueprint.",
-      "audience": "Curious explorers and pattern-seekers who want to enter their birth details, palm readings or dream symbols and see how different cultural systems and traditions interpret them side by side, alongside scholars working with historical manuscripts.",
-      "today": "A live multi-tradition platform at astralnexus.athi360.uk across 7 languages: calculates your birth chart (Lagna, Moon sign, rising sign, nakshatras and dashas) on your own device with a real open-source ephemeris, alongside cross-cultural reading traditions, card decks and dream dossiers backed by 530+ researched sources.",
-      "future": "Expanded palmistry (Hastarekha) and comparative cultural reading modules, place-aware sky tools, and a cited archive of ancient palm leaves and historical texts."
+      "audience": "Curious explorers and pattern-seekers comparing how different cultural systems and traditions calculate and interpret a chart.",
+      "today": "Suspended (archival build remains online at astralnexus.athi360.uk): calculates birth charts (Lagna, Moon sign, rising sign, nakshatras and dashas) locally on device with an open-source ephemeris across 7 languages, backed by 530+ researched sources. Active development is suspended because, despite the source depth underneath, the web experience still lands in the same generic category as countless other astrology websites.",
+      "future": "Suspended. The existing ephemeris calculator and 530-source dossier archive remain online as a completed static record."
     }
   ]
 }

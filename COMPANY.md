@@ -17,4 +17,4 @@
 - 74100 - Specialised design activities
 - 74909 - Other professional, scientific and technical activities not elsewhere classified
 
-Source: Companies House, checked 2026-10-05.
+Source: Companies House, checked 2026-11-30.
